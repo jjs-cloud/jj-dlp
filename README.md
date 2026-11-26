@@ -1,6 +1,6 @@
 2026 November 26
 
-Development of jj-dlp v1 has now stopped. Download the new version of jj-dlp at https://github.com/jj-dlp/jj-dlp2
+Development of jj-dlp v1 has now stopped. Download the new version of jj-dlp at https://github.com/jjs-cloud/jj-dlp2
 
 ## Quick Start Guide:
   
